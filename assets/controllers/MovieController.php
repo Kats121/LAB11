@@ -12,13 +12,13 @@ class MovieController extends AbstractController
         ['id' => 1, 'title' => 'Inception', 'year' => 2010, 'description' => 'A thief who steals corporate secrets through dream-sharing technology.'],
         ['id' => 2, 'title' => 'The Matrix', 'year' => 1999, 'description' => 'A hacker discovers the world is a simulation and rebels against it.'],
         ['id' => 3, 'title' => 'Interstellar', 'year' => 2014, 'description' => 'A group of explorers travel through a wormhole in space in an attempt to save humanity.'],
-        // Добавьте ещё фильмы по желанию
+
     ];
 
     #[Route('/movies', name: 'movies_list')]
     public function index(): Response
     {
-        // Передаём весь список в шаблон
+      
         return $this->render('movies/index.html.twig', [
             'movies' => $this->movies,
         ]);
