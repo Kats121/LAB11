@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Каталог фильмов{% endblock %}</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        nav a { margin-right: 15px; text-decoration: none; }
+        nav a:hover { text-decoration: underline; }
+        table { border-collapse: collapse; width: 100%; max-width: 600px; }
+        th, td { border: 1px solid #ddd; padding: 8px; }
+        th { background-color: #f2f2f2; }
+        button, .btn-link {
+            background-color: #008CBA; 
+            color: white; 
+            border: none; 
+            padding: 6px 12px;
+            cursor: pointer; 
+            border-radius: 3px;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        button:hover, .btn-link:hover {
+            background-color: #005f73;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="/movies.html.twig/">Список фильмов</a>
+        <a href="/list.html.twig/">Случайный фильм</a>
+    </nav>
+
+    <hr>
+
+    {% block body %}{% endblock %}
+</body>
+</html>
