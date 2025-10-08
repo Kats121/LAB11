@@ -17,7 +17,7 @@ class MovieController extends AbstractController
 
     #[Route('/movies', name: 'movies_list')]
     public function index(): Response
-    {
+    {       
       
         return $this->render('movies/index.html.twig', [
             'movies' => $this->movies,
